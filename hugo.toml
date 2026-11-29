@@ -8,7 +8,8 @@ enableRobotsTXT = true
   author = "José Brotons Pomares"
   email = "josebrotonspomares@gmail.com"
   github = "https://github.com/J-BrotonsPomares"
-  photo = "https://github.com/user-attachments/assets/5b15dba4-00cd-41c0-8ee2-1b03696234b5"
+  LinkedIn = "www.linkedin.com/in/j-brotonspomare"
+  photo = "https://github.com/user-attachments/assets/8e742b4f-1c3c-4bef-ad27-848a5db004f1"
   description = "Portfolio profesional de biotecnología, investigación clínica y operaciones clínicas."
 
 [languages]
