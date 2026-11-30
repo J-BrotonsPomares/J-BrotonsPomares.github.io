@@ -9,7 +9,7 @@ enableRobotsTXT = true
   email = "josebrotonspomares@gmail.com"
   github = "https://github.com/J-BrotonsPomares"
   LinkedIn = "www.linkedin.com/in/j-brotonspomare"
-  photo = "static/files/jose-brotons.jpeg"
+  photo = "/files/jose-brotons.jpeg"
   description = "Portfolio profesional de biotecnología, investigación clínica y operaciones clínicas."
 
 [languages]
