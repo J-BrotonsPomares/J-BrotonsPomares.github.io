@@ -1,17 +1,18 @@
 ---
 title: "Site Management & Clinical Quality Oversight Simulation (ARI-DM2-201)"
 date: 2026-11-14
-weight: 1
+weight: 2
 type: "Independent project · Simulated case"
 description: "3-part CRO-grade operational package for a simulated multicentre Phase IIb T2DM trial (12 sites), covering ICH E6(R3)/M11 protocol summary, 5x5 CtQ risk matrix, Risk-Based Monitoring (Targeted SDV/SDR), Site Feasibility, SIV, ISF audit readiness, and CAPA."
 repo: "https://github.com/J-BrotonsPomares/Operaciones-clinicas-y-supervisiones-de-calidad"
-pdf: "/files/Proyecto_4_Operaciones_Clinicas_Supervision_Calidad.pdf"
+pdf: "/files/Proyecto_4_Operaciones_Clinicas_Supervision_Calidad_EN.pdf"
 ---
 
 > **Curricular transparency notice:** Independent training simulation based on a fictional clinical trial scenario (*ARI-DM2-201 / AURORA-DM2*). It does not constitute a real clinical trial or prior employment in a CRO or pharmaceutical company.
 
 <div class="actions">
-  <a class="btn primary" href="/files/Proyecto_4_Operaciones_Clinicas_Supervision_Calidad.pdf" download>Download PDF Dossier</a>
+  <a class="btn primary" href="/files/Proyecto_4_Operaciones_Clinicas_Supervision_Calidad_EN.pdf" download>Download PDF (EN)</a>
+  <a class="btn" href="/files/Proyecto_4_Operaciones_Clinicas_Supervision_Calidad.pdf" download>Download PDF (ES)</a>
   <a class="btn" href="https://github.com/J-BrotonsPomares/Operaciones-clinicas-y-supervisiones-de-calidad" target="_blank" rel="noopener">Open GitHub Repository ↗</a>
 </div>
 
