@@ -1,7 +1,7 @@
 ---
 title: "Simulación Integral de Gestión de Centros y Supervisión de Calidad (ARI-DM2-201)"
 date: 2026-11-14
-weight: 1
+weight: 2
 type: "Proyecto independiente · Caso simulado"
 description: "Simulación CRO-grade en 3 partes para un ensayo Fase IIb multicéntrico en DM2 (12 centros): resumen operativo del protocolo (ICH E6(R3)/M11), matriz de riesgos CtQ, RBM (Targeted SDV/SDR), Site Feasibility, SIV, revisión ISF y plan CAPA."
 repo: "https://github.com/J-BrotonsPomares/Operaciones-clinicas-y-supervisiones-de-calidad"
@@ -11,7 +11,8 @@ pdf: "/files/Proyecto_4_Operaciones_Clinicas_Supervision_Calidad.pdf"
 > **Aviso de transparencia curricular:** Proyecto formativo independiente basado en un escenario clínico ficticio (*ARI-DM2-201 / AURORA-DM2*). No representa un ensayo clínico real ni experiencia laboral previa en CRO o industria farmacéutica.
 
 <div class="actions">
-  <a class="btn primary" href="/files/Proyecto_4_Operaciones_Clinicas_Supervision_Calidad.pdf" download>Descargar dossier PDF</a>
+  <a class="btn primary" href="/files/Proyecto_4_Operaciones_Clinicas_Supervision_Calidad.pdf" download>Descargar PDF (ES)</a>
+  <a class="btn" href="/files/Proyecto_4_Operaciones_Clinicas_Supervision_Calidad_EN.pdf" download>Descargar PDF (EN)</a>
   <a class="btn" href="https://github.com/J-BrotonsPomares/Operaciones-clinicas-y-supervisiones-de-calidad" target="_blank" rel="noopener">Abrir repositorio en GitHub ↗</a>
 </div>
 
