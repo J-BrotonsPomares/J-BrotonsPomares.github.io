@@ -5,14 +5,14 @@ weight: 1
 type: "Proyecto independiente · Caso simulado"
 description: "Paquete operativo CRO-grade en 6 módulos para un ensayo clínico respiratorio multinacional Fase III en España (RMS), Alemania y Suiza: presentaciones CTIS (Reglamento UE 536/2014), gobernanza DIA TMF Reference Model, enmiendas sustanciales, monitorización remota In-House CRA y cierre (COV / Database Lock)."
 repo: "https://github.com/J-BrotonsPomares/Multinational-Clinical-Trial-Start-Up-eTMF-Governance-and-Centralized-Monitoring-Simulation"
-pdf: "https://github.com/J-BrotonsPomares/Multinational-Clinical-Trial-Start-Up-eTMF-Governance-and-Centralized-Monitoring-Simulation/raw/main/Proyecto%205%20-%20Start-Up%20Multinacional%2C%20Gobernanza%20eTMF%20y%20Monitorizacion%20Centralizada%20%28AERO-EOS-301%29.pdf"
+pdf: "https://github.com/J-BrotonsPomares/Multinational-Clinical-Trial-Start-Up-eTMF-Governance-and-Centralized-Monitoring-Simulation/raw/main/Proyecto%205%20-%20Start-Up%20Multinacional%2C%20Gobernanza%20eTMF%20y%20Monitorizacion%20Centralizada%20(AERO-EOS-301).pdf"
 ---
 
 > **Aviso de transparencia curricular:** Proyecto formativo independiente basado en un escenario clínico multinacional ficticio (*AERO-EOS-301*). No representa un ensayo clínico real, una presentación regulatoria ante autoridades ni experiencia laboral previa en CRO o industria farmacéutica.
 
 <div class="actions">
-  <a class="btn primary" href="https://github.com/J-BrotonsPomares/Multinational-Clinical-Trial-Start-Up-eTMF-Governance-and-Centralized-Monitoring-Simulation/raw/main/Proyecto%205%20-%20Start-Up%20Multinacional%2C%20Gobernanza%20eTMF%20y%20Monitorizacion%20Centralizada%20%28AERO-EOS-301%29.pdf" target="_blank" rel="noopener">Ver / Descargar PDF (ES)</a>
-  <a class="btn" href="https://github.com/J-BrotonsPomares/Multinational-Clinical-Trial-Start-Up-eTMF-Governance-and-Centralized-Monitoring-Simulation/raw/main/Project%205%20-%20Multinational%20Clinical%20Trial%20Start-Up%2C%20eTMF%20Governance%20and%20Centralized%20Monitoring%20Simulation%20%28AERO-EOS-301%29.pdf" target="_blank" rel="noopener">Ver / Descargar PDF (EN)</a>
+  <a class="btn primary" href="https://github.com/J-BrotonsPomares/Multinational-Clinical-Trial-Start-Up-eTMF-Governance-and-Centralized-Monitoring-Simulation/raw/main/Proyecto%205%20-%20Start-Up%20Multinacional%2C%20Gobernanza%20eTMF%20y%20Monitorizacion%20Centralizada%20(AERO-EOS-301).pdf" target="_blank" rel="noopener">Ver / Descargar PDF (ES)</a>
+  <a class="btn" href="https://github.com/J-BrotonsPomares/Multinational-Clinical-Trial-Start-Up-eTMF-Governance-and-Centralized-Monitoring-Simulation/raw/main/Project%205%20-%20Multinational%20Clinical%20Trial%20Start-Up%2C%20eTMF%20Governance%20and%20Centralized%20Monitoring%20Simulation%20(AERO-EOS-301).pdf" target="_blank" rel="noopener">Ver / Descargar PDF (EN)</a>
   <a class="btn" href="https://github.com/J-BrotonsPomares/Multinational-Clinical-Trial-Start-Up-eTMF-Governance-and-Centralized-Monitoring-Simulation" target="_blank" rel="noopener">Abrir repositorio en GitHub ↗</a>
 </div>
 
@@ -44,5 +44,4 @@ pdf: "https://github.com/J-BrotonsPomares/Multinational-Clinical-Trial-Start-Up-
     <li><strong>Monitorización Remota y Centralizada:</strong> Seguimiento mediante indicadores clave de riesgo (KRIs), revisión centralizada de datos y gestión operativa de excursiones de temperatura del IMP.</li>
     <li><strong>Visita de Cierre y Database Lock:</strong> Checklist de cierre de centro, conciliación final de medicación, verificación de archivo ISF/eTMF y cierre de base de datos (DBL).</li>
   </ul>
-</details>
 </details>
