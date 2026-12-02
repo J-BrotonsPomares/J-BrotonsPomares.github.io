@@ -5,13 +5,13 @@ weight: 2
 type: "Independent project · Simulated case"
 description: "3-part CRO-grade operational package for a simulated multicentre Phase IIb T2DM trial (12 sites), covering ICH E6(R3)/M11 protocol summary, 5x5 CtQ risk matrix, Risk-Based Monitoring (Targeted SDV/SDR), Site Feasibility, SIV, ISF audit readiness, and CAPA."
 repo: "https://github.com/J-BrotonsPomares/Operaciones-clinicas-y-supervisiones-de-calidad"
-pdf: "https://github.com/J-BrotonsPomares/Operaciones-clinicas-y-supervisiones-de-calidad/raw/main/Proyecto%204%20-%20Dossier%20integral%20de%20operaciones%20cl%C3%ADnicas%20y%20supervisi%C3%B3n%20de%20calidad%20%28EN%29.pdf"
+pdf: "https://github.com/J-BrotonsPomares/Operaciones-clinicas-y-supervisiones-de-calidad/raw/main/Project%204%20-%20Comprehensive%20clinical%20operations%20and%20quality%20oversight%20(EN).pdf"
 ---
 
 > **Curricular transparency notice:** Independent training simulation based on a fictional clinical trial scenario (*ARI-DM2-201 / AURORA-DM2*). It does not constitute a real clinical trial or prior employment in a CRO or pharmaceutical company.
 
 <div class="actions">
-  <a class="btn primary" href="https://github.com/J-BrotonsPomares/Operaciones-clinicas-y-supervisiones-de-calidad/raw/main/Proyecto%204%20-%20Dossier%20integral%20de%20operaciones%20cl%C3%ADnicas%20y%20supervisi%C3%B3n%20de%20calidad%20%28EN%29.pdf" target="_blank" rel="noopener">View / Download PDF (EN)</a>
+  <a class="btn primary" href="https://github.com/J-BrotonsPomares/Operaciones-clinicas-y-supervisiones-de-calidad/raw/main/Project%204%20-%20Comprehensive%20clinical%20operations%20and%20quality%20oversight%20(EN).pdf" target="_blank" rel="noopener">View / Download PDF (EN)</a>
   <a class="btn" href="https://github.com/J-BrotonsPomares/Operaciones-clinicas-y-supervisiones-de-calidad/raw/main/Proyecto%204%20-%20Dossier%20integral%20de%20operaciones%20cl%C3%ADnicas%20y%20supervisi%C3%B3n%20de%20calidad.pdf" target="_blank" rel="noopener">View / Download PDF (ES)</a>
   <a class="btn" href="https://github.com/J-BrotonsPomares/Operaciones-clinicas-y-supervisiones-de-calidad" target="_blank" rel="noopener">Open GitHub Repository ↗</a>
 </div>
@@ -44,9 +44,6 @@ pdf: "https://github.com/J-BrotonsPomares/Operaciones-clinicas-y-supervisiones-d
   <ul>
     <li><strong>Site Feasibility:</strong> Comparative scoring of 3 simulated sites (<code>Site A / B / C</code>) using a 1–5 rubric, confidence rating, and 3-scenario sensitivity analysis.</li>
     <li><strong>SIV &amp; Query Management:</strong> <em>Site Initiation Visit (SIV)</em> readiness/follow-up tracking and <em>Query Tracker</em> management with query aging metrics.</li>
-    <li><strong>Audit Readiness &amp; CAPA:</strong> <em>Investigator Site File (ISF)</em> audit-readiness review, 5-Whys Root Cause Analysis, CAPA plan with effectiveness checks, and STAR technical defense.</li>
-  </ul>
-</details>
     <li><strong>Audit Readiness &amp; CAPA:</strong> <em>Investigator Site File (ISF)</em> audit-readiness review, 5-Whys Root Cause Analysis, CAPA plan with effectiveness checks, and STAR technical defense.</li>
   </ul>
 </details>
