@@ -12,7 +12,7 @@ pdf: "https://github.com/J-BrotonsPomares/Operaciones-clinicas-y-supervisiones-d
 
 <div class="actions">
   <a class="btn primary" href="https://github.com/J-BrotonsPomares/Operaciones-clinicas-y-supervisiones-de-calidad/raw/main/Proyecto%204%20-%20Dossier%20integral%20de%20operaciones%20cl%C3%ADnicas%20y%20supervisi%C3%B3n%20de%20calidad.pdf" target="_blank" rel="noopener">Ver / Descargar PDF (ES)</a>
-  <a class="btn" href="https://github.com/J-BrotonsPomares/Operaciones-clinicas-y-supervisiones-de-calidad/raw/main/Proyecto%204%20-%20Dossier%20integral%20de%20operaciones%20cl%C3%ADnicas%20y%20supervisi%C3%B3n%20de%20calidad%20%28EN%29.pdf" target="_blank" rel="noopener">Ver / Descargar PDF (EN)</a>
+  <a class="btn" href="https://github.com/J-BrotonsPomares/Operaciones-clinicas-y-supervisiones-de-calidad/raw/main/Project%204%20-%20Comprehensive%20clinical%20operations%20and%20quality%20oversight%20(EN).pdf" target="_blank" rel="noopener">Ver / Descargar PDF (EN)</a>
   <a class="btn" href="https://github.com/J-BrotonsPomares/Operaciones-clinicas-y-supervisiones-de-calidad" target="_blank" rel="noopener">Abrir repositorio en GitHub ↗</a>
 </div>
 
