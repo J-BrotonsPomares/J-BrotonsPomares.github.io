@@ -5,14 +5,14 @@ weight: 1
 type: "Independent project · Simulated case"
 description: "6-module CRO-grade operational package for a simulated multinational Phase III respiratory trial across Spain (RMS), Germany, and Switzerland, covering EU CTR 536/2014 CTIS submissions, DIA TMF Reference Model governance, substantial modifications, In-House CRA remote monitoring, and COV / Database Lock readiness."
 repo: "https://github.com/J-BrotonsPomares/Multinational-Clinical-Trial-Start-Up-eTMF-Governance-and-Centralized-Monitoring-Simulation"
-pdf: "/files/Proyecto_5_StartUp_Multinacional_eTMF_Monitorizacion_EN.pdf"
+pdf: "https://github.com/J-BrotonsPomares/Multinational-Clinical-Trial-Start-Up-eTMF-Governance-and-Centralized-Monitoring-Simulation/raw/main/Project%205%20-%20Multinational%20Clinical%20Trial%20Start-Up%2C%20eTMF%20Governance%20and%20Centralized%20Monitoring%20Simulation%20%28AERO-EOS-301%29.pdf"
 ---
 
 > **Curricular transparency notice:** Independent training simulation based on a fictional multinational clinical trial scenario (*AERO-EOS-301*). It does not constitute a real clinical trial, regulatory submission, or prior employment in a CRO or pharmaceutical company.
 
 <div class="actions">
-  <a class="btn primary" href="/files/Proyecto_5_StartUp_Multinacional_eTMF_Monitorizacion_EN.pdf" download>Download PDF (EN)</a>
-  <a class="btn" href="/files/Proyecto_5_StartUp_Multinacional_eTMF_Monitorizacion_ES.pdf" download>Download PDF (ES)</a>
+  <a class="btn primary" href="https://github.com/J-BrotonsPomares/Multinational-Clinical-Trial-Start-Up-eTMF-Governance-and-Centralized-Monitoring-Simulation/raw/main/Project%205%20-%20Multinational%20Clinical%20Trial%20Start-Up%2C%20eTMF%20Governance%20and%20Centralized%20Monitoring%20Simulation%20%28AERO-EOS-301%29.pdf" target="_blank" rel="noopener">View / Download PDF (EN)</a>
+  <a class="btn" href="https://github.com/J-BrotonsPomares/Multinational-Clinical-Trial-Start-Up-eTMF-Governance-and-Centralized-Monitoring-Simulation/raw/main/Proyecto%205%20-%20Start-Up%20Multinacional%2C%20Gobernanza%20eTMF%20y%20Monitorizacion%20Centralizada%20%28AERO-EOS-301%29.pdf" target="_blank" rel="noopener">View / Download PDF (ES)</a>
   <a class="btn" href="https://github.com/J-BrotonsPomares/Multinational-Clinical-Trial-Start-Up-eTMF-Governance-and-Centralized-Monitoring-Simulation" target="_blank" rel="noopener">Open GitHub Repository ↗</a>
 </div>
 
@@ -41,6 +41,10 @@ pdf: "/files/Proyecto_5_StartUp_Multinacional_eTMF_Monitorizacion_EN.pdf"
 <details>
   <summary><strong>Modules 5 &amp; 6 — Centralized In-House CRA Monitoring &amp; Trial Close-Out (COV / DBL)</strong></summary>
   <ul>
+    <li><strong>Remote &amp; Centralized Monitoring:</strong> Key Risk Indicator (KRI) surveillance, centralized data review, and operational management of IMP temperature excursions.</li>
+    <li><strong>Close-Out Visit &amp; Database Lock:</strong> Site close-out readiness checklist, final IMP reconciliation, ISF/eTMF archival verification, and Database Lock (DBL) sign-off workflow.</li>
+  </ul>
+</details>
     <li><strong>Remote &amp; Centralized Monitoring:</strong> Key Risk Indicator (KRI) surveillance, centralized data review, and operational management of IMP temperature excursions.</li>
     <li><strong>Close-Out Visit &amp; Database Lock:</strong> Site close-out readiness checklist, final IMP reconciliation, ISF/eTMF archival verification, and Database Lock (DBL) sign-off workflow.</li>
   </ul>
